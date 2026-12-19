@@ -1,10 +1,10 @@
-fastapi==0.162.0
-uvicorn==0.54.0
-pandas==3.1.1
-pydantic==2.14.3
-scikit-learn==1.9.1
+fastapi==0.168.1
+uvicorn==0.57.0
+pandas==3.1.2
+pydantic==2.14.4
+scikit-learn==1.10.0
 joblib==1.6.0
 pytest==9.2.0
-httpx==0.28.1
+httpx==0.29.0
 python-dotenv==1.2.4
-google-genai==3.0.0
+google-genai==3.10.0
